@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jualan Robux Murah - [Nama Anda]</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: linear-gradient(to bottom, #00a2ff, #ff6b6b); color: #333; }
+        header { background-color: #ff4757; color: white; text-align: center; padding: 2rem; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        .product { border: 2px solid #ddd; margin: 1rem; padding: 1rem; background: white; border-radius: 10px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .product img { max-width: 100%; height: 200px; object-fit: cover; border-radius: 8px; }
+        .product h3 { margin: 0.5rem 0; color: #ff4757; }
+        .product p { margin: 0.5rem 0; }
+        .buy-btn { background-color: #00a2ff; color: white; border: none; padding: 0.5rem 1rem; cursor: pointer; border-radius: 5px; font-size: 1rem; }
+        .buy-btn:hover { background-color: #007bff; }
+        footer { background-color: #333; color: white; text-align: center; padding: 1rem; }
+        @media (min-width: 768px) { .product { display: inline-block; width: 30%; vertical-align: top; } }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jualan Robux Murah & Cepat!</h1>
+        <p>Selamat datang di toko Robux saya. Beli Robux dengan harga terbaik!</p>
+    </header>
+    <div class="container">
+        <h2>Paket Robux</h2>
+        
+        <!-- Paket 1: 100 Robux -->
+        <div class="product">
+            <img src="https://tr.rbxcdn.com/180DAY-4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b4b/768/432/Image/Webp/noFilter" alt="Roblox Robux">
+            <h3>100 Robux</h3>
+            <p>Dapatkan 100 Robux untuk upgrade akun Roblox Anda! Harga spesial.</p>
+            <p><strong>Harga: Rp 15.000</strong></p>
+            <button class="buy-btn" onclick="window.open('https://wa.me/6285187059550?text=Hai,%20saya%20mau%20beli%20100%20Robux', '_blank')">Beli Sekarang via WhatsApp</button>
+        </div>
+        
+        <!-- Paket 2: 200 Robux (opsional, tambahan) -->
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Roblox Game">
+            <h3>200 Robux</h3>
+            <p>Lebih banyak Robux untuk bermain lebih lama! Bonus item virtual.</p>
+            <p><strong>Harga: Rp 30.000</strong></p>
+            <button class="buy-btn" onclick="window.open('https://wa.me/6285187059550?text=Hai,%20saya%20mau%20beli%20200%20Robux', '_blank')">Beli Sekarang via WhatsApp</button>
+        </div>
+        
+        <!-- Paket 3: 500 Robux (opsional) -->
+        <div class="product">
+            <img src="https://static.wikia.nocookie.net/roblox/images/6/68/Robux.png/revision/latest?cb=20200115192234" alt="Robux Icon">
+            <h3>500 Robux</h3>
+            <p>Paket besar untuk pemain serius! Diskon spesial.</p>
+            <p><strong>Harga: Rp 70.000</strong></p>
+            <button class="buy-btn" onclick="window.open('https://wa.me/6285187059550?text=Hai,%20saya%20mau%20beli%20500%20Robux', '_blank')">Beli Sekarang via WhatsApp</button>
+        </div>
+        
+        <h2>Cara Pembelian</h2>
+        <p>Klik tombol "Beli Sekarang" untuk menghubungi saya via WhatsApp. Bayar via transfer bank atau e-wallet, lalu saya kirim Robux ke akun Roblox Anda.</p>
+        <p><strong>Nomor Kontak: +62 851-8705-9550</strong></p>
+    </div>
+    <footer>
+        <p>&copy; 2023 [Fatz]. Semua hak dilindungi. Hubungi untuk pertanyaan!</p>
+    </footer>
+</body>
+</html>
